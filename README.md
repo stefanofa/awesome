@@ -637,7 +637,7 @@
 
 * [jakubkrehel/loading](https://github.com/jakubkrehel/loading) - A lightweight library full of beautiful loading indicators for React.
 
-* [nightly-labs/openbot](https://github.com/nightly-labs/openbot) - A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.
+* [nightly-labs/openbot](https://github.com/nightly-labs/openbot) - OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.
 
 * [CopilotKit/openfuse](https://github.com/CopilotKit/openfuse) - A personal agent with a browser, terminal, files, and work that keeps going built with CopilotKit and AG-UI.
 
@@ -1731,8 +1731,6 @@
 
 * [sadmann7/tablecn](https://github.com/sadmann7/tablecn) - Data table and data grid components built with shadcn/ui, featuring sorting, filtering, pagination, infinite scrolling, and real-time collaboration.
 
-* [anomalyco/opencode](https://github.com/anomalyco/opencode) - The open source coding agent.
-
 * [florian-lefebvre/astro-integration-kit](https://github.com/florian-lefebvre/astro-integration-kit) - A package that contains utilities to help you build Astro integrations.
 
 * [imskyleen/animate-ui](https://github.com/imskyleen/animate-ui) - Fully animated, open-source component distribution built with React, TypeScript, Tailwind CSS, Motion, and Shadcn CLI. Browse a list of components you can install, modify, and use in your projects.
@@ -2815,6 +2813,8 @@
 
 * [sxyazi/yazi](https://github.com/sxyazi/yazi) - 💥 Blazing fast terminal file manager written in Rust, based on async I/O.
 
+* [anomalyco/opencode](https://github.com/anomalyco/opencode) - The open source coding agent.
+
 * [moonrepo/proto](https://github.com/moonrepo/proto) - A pluggable multi-language version manager.
 
 * [jdx/mise](https://github.com/jdx/mise) - dev tools, env vars, task runner
@@ -3209,7 +3209,7 @@
 
 * [antirez/ds4](https://github.com/antirez/ds4) - DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
 
-* [daijro/camoufox](https://github.com/daijro/camoufox) - 🦊 Anti-detect browser
+* [daijro/camoufox](https://github.com/daijro/camoufox) - 🐱 Anti-detect browser based on Mozilla's Firefox
 
 * [vercel-labs/zerolang](https://github.com/vercel-labs/zerolang) - The Programming Language for Agents
 
