@@ -2,6 +2,7 @@
 
 ## Table of Contents
 
+* [PowerShell](#powershell)
 * [Python](#python)
 * [miscellaneous](#miscellaneous)
 * [C++](#c)
@@ -41,13 +42,17 @@
 * [Jinja](#jinja)
 * [SCSS](#scss)
 
+## PowerShell
+
+* [1276486/ZERO-X-Bypass-Jailbreak](https://github.com/1276486/ZERO-X-Bypass-Jailbreak) - ZERO-X 破甲 — AI client jailbreak & prompt-injection tool for Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / Doubao. One-click instruction injection · AI jailbreak · prompt injection · LLM security · EDR bypass · shellcode · webshell · reverse engineering · pentest · red team · Windows. | 交流群：1群 764635322 · 2群 1129853613 · 3群 1102892555
+
 ## Python
 
 * [Intelfy-Co/virality-skills](https://github.com/Intelfy-Co/virality-skills) - Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.
 
 * [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) - Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.
 
-* [anshpay/simbox](https://github.com/anshpay/simbox) - Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.
+* [anshpay/simbox](https://github.com/anshpay/simbox) - Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.
 
 * [ZallaxDev/emerald-3ds](https://github.com/ZallaxDev/emerald-3ds) - Native Pokémon Emerald port for Nintendo 3DS, featuring dual-screen gameplay, stereoscopic 3D, and a fully 3D world.
 
@@ -169,7 +174,7 @@
 
 * [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) - The agent that grows with you
 
-* [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) - World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.
+* [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) - Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.
 
 * [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) - Open Source AI Platform - AI Chat with advanced features that works with every LLM
 
@@ -247,7 +252,7 @@
 
 * [github/spec-kit](https://github.com/github/spec-kit) - 💫 Toolkit to help you get started with SDD or any other process!
 
-* [unslothai/unsloth](https://github.com/unslothai/unsloth) - Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+* [unslothai/unsloth](https://github.com/unslothai/unsloth) - Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
 
 * [e2b-dev/E2B](https://github.com/e2b-dev/E2B) - Open-source, secure environment with real-world tools for enterprise-grade agents.
 
@@ -731,7 +736,7 @@
 
 * [genex-games/genex-desktop](https://github.com/genex-games/genex-desktop) - Open-source desktop app for AI-native game dev. Build in Unreal Engine, Unity, Godot, Roblox or Three.js with any AI, including local models.
 
-* [e2e-inc/e2e](https://github.com/e2e-inc/e2e) - Next generation e2e testing framework for web and mobile apps.
+* [e2e-inc/e2e](https://github.com/e2e-inc/e2e) - e2e (e2e.com) is an open source testing framework for web, mobile and desktop. Use precise locators, plain-language steps, or mix both in one test.
 
 * [elmohq/elmo](https://github.com/elmohq/elmo) - Open-source Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) platform. Track how ChatGPT, Claude, Perplexity, Gemini, Copilot, Grok, and Google AI Overviews mention and cite your brand in AI search. MIT-licensed, self-hostable, every metric auditable in code.
 
@@ -753,7 +758,7 @@
 
 * [jakubkrehel/loading](https://github.com/jakubkrehel/loading) - A lightweight library full of beautiful loading indicators for React.
 
-* [nightly-labs/openbot](https://github.com/nightly-labs/openbot) - OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.
+* [openbot-hub/openbot](https://github.com/openbot-hub/openbot) - OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.
 
 * [CopilotKit/openfuse](https://github.com/CopilotKit/openfuse) - A personal agent with a browser, terminal, files, and work that keeps going built with CopilotKit and AG-UI.
 
@@ -827,7 +832,7 @@
 
 * [alchemy-run/distilled](https://github.com/alchemy-run/distilled) - Effect-native SDKs for cloud providers
 
-* [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) - Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.
+* [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) - Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.
 
 * [zenbu-labs/terminal-code](https://github.com/zenbu-labs/terminal-code) - VS Code in the terminal
 
@@ -971,7 +976,7 @@
 
 * [inkeep/agents](https://github.com/inkeep/agents) - Create AI Agents in a No-Code Visual Builder or TypeScript SDK with full 2-way sync. For shipping AI assistants and multi-agent AI workflows.
 
-* [inkeep/open-knowledge](https://github.com/inkeep/open-knowledge) - Beautiful, AI-native markdown IDE and LLM wiki
+* [inkeep/openknowledge](https://github.com/inkeep/openknowledge) - Beautiful, AI-native markdown IDE and LLM wiki
 
 * [gmi-software/react-native-better-maps](https://github.com/gmi-software/react-native-better-maps) - Faster, typed maps for React Native, built on Nitro Modules
 
@@ -1025,7 +1030,7 @@
 
 * [lynx-family/lynx-ui](https://github.com/lynx-family/lynx-ui) - Out-of-the-box Lynx Component Library
 
-* [vercel-labs/zerolang](https://github.com/vercel-labs/zerolang) - A development system for agents to write programs directly as hex machine code
+* [vercel-labs/zerolang](https://github.com/vercel-labs/zerolang) - The toolchain for agent-written machine code
 
 * [AndrewPrifer/liquid-dom](https://github.com/AndrewPrifer/liquid-dom) - Liquid Glass for the Web
 
@@ -1187,7 +1192,7 @@
 
 * [piyushzingade/motionwind](https://github.com/piyushzingade/motionwind) - Write Framer Motion animations as Tailwind-style utility classes – Motionwind transforms animate-\* classes into motion props at build time with zero imports and zero boilerplate.
 
-* [ratel-ai/ratel](https://github.com/ratel-ai/ratel) - The continuous improvement layer for AI agents. Ratel reads every run, finds what breaks, and comes to you with the fix, already tested. Self-hosted: one app, one Postgres. Includes the TypeScript and Python SDK.
+* [ratel-ai/ratel](https://github.com/ratel-ai/ratel) - The continuous improvement platform for AI agents. Ratel reads every run, finds what breaks, and comes to you with the fix, already tested. Self-hosted: one app, one Postgres. Includes the TypeScript and Python SDK.
 
 * [margelo/react-native-graph](https://github.com/margelo/react-native-graph) - 📈 Beautiful, high-performance Graphs and Charts for React Native built with Skia
 
@@ -1345,7 +1350,7 @@
 
 * [mutativejs/travels](https://github.com/mutativejs/travels) - A fast, framework-agnostic undo/redo core powered by Mutative JSON Patch
 
-* [callstack/agent-device](https://github.com/callstack/agent-device) - Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, and desktop apps on devices and simulators, locally or in the cloud.
+* [callstack/agent-device](https://github.com/callstack/agent-device) - Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, wearables, and desktop apps on devices and simulators, locally or in the cloud.
 
 * [redphx/better-xcloud](https://github.com/redphx/better-xcloud) - Userscript to improve Xbox Cloud Gaming (xCloud) and Remote Play experiences on web browsers
 
@@ -2173,7 +2178,7 @@
 
 * [dmno-dev/dmno](https://github.com/dmno-dev/dmno) - The missing middleware for your configuration and secrets.
 
-* [browserless/browserless](https://github.com/browserless/browserless) - Deploy headless browsers in Docker. Run on our cloud or bring your own. Free for non-commercial uses.
+* [browserless/browserless](https://github.com/browserless/browserless) - Self-hosted headless browsers in Docker for Puppeteer, Playwright and AI agents. Or use our cloud.
 
 * [ComponentDriven/csf](https://github.com/ComponentDriven/csf) - Component Story Format is an open standard for UI component examples based on JavaScript ES6 modules.
 
