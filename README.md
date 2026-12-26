@@ -46,6 +46,8 @@
 
 ## Python
 
+* [pingdotgg/t3os](https://github.com/pingdotgg/t3os) - An OS for your agents. Pretty sloppy. Early alpha. Be careful.
+
 * [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert) - Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.
 
 * [ndragun92/gamedev-craft](https://github.com/ndragun92/gamedev-craft) - Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real games. Compatible with Claude Code, Codex and other AI agents.
@@ -258,7 +260,7 @@
 
 * [e2b-dev/E2B](https://github.com/e2b-dev/E2B) - Open-source, secure environment with real-world tools for enterprise-grade agents.
 
-* [browser-use/browser-use](https://github.com/browser-use/browser-use) - Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.
+* [browser-use/browser-use](https://github.com/browser-use/browser-use) - Stealth browser infrastructure for AI agents.
 
 * [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) - SoTA open-source TTS
 
@@ -1215,8 +1217,6 @@
 * [meta/astryx](https://github.com/meta/astryx) - An open source design system that's fully customizable and agent ready
 
 * [vercel-labs/openwiki](https://github.com/vercel-labs/openwiki) -
-
-* [inkeep/agents](https://github.com/inkeep/agents) - Create AI Agents in a No-Code Visual Builder or TypeScript SDK with full 2-way sync. For shipping AI assistants and multi-agent AI workflows.
 
 * [inkeep/openknowledge](https://github.com/inkeep/openknowledge) - Beautiful, AI-native markdown IDE and LLM wiki
 
