@@ -2,6 +2,25 @@
 
 ## Table of Contents
 
+* [explorer](#explorer)
+* [grand-theft-auto](#grand-theft-auto)
+* [gta](#gta)
+* [gta-vi-pc](#gta-vi-pc)
+* [gta5-toolkit](#gta5-toolkit)
+* [gta6](#gta6)
+* [linux](#linux)
+* [mod](#mod)
+* [modding](#modding)
+* [modifications](#modifications)
+* [openiv](#openiv)
+* [openiv-alternative](#openiv-alternative)
+* [rdr2](#rdr2)
+* [red-dead-redemption2](#red-dead-redemption2)
+* [rockstargames](#rockstargames)
+* [rpf](#rpf)
+* [rpf-archive](#rpf-archive)
+* [rpf9](#rpf9)
+* [windows](#windows)
 * [ai-agents](#ai-agents)
 * [autoinstall](#autoinstall)
 * [claude-code](#claude-code)
@@ -33,7 +52,6 @@
 * [ios-automation](#ios-automation)
 * [ipad](#ipad)
 * [iphone](#iphone)
-* [linux](#linux)
 * [macos](#macos)
 * [mcp-server](#mcp-server)
 * [mobile-automation](#mobile-automation)
@@ -177,7 +195,6 @@
 * [open-source](#open-source)
 * [sidebar](#sidebar)
 * [ublock-origin](#ublock-origin)
-* [windows](#windows)
 * [godot-plugin](#godot-plugin)
 * [android](#android)
 * [dawn](#dawn)
@@ -591,6 +608,7 @@
 * [imessage](#imessage)
 * [sms](#sms)
 * [photon](#photon)
+* [blood](#blood)
 * [cpp](#cpp)
 * [dsh-plugin](#dsh-plugin)
 * [java](#java)
@@ -665,7 +683,6 @@
 * [age-of-empires](#age-of-empires)
 * [fal](#fal)
 * [game-modding](#game-modding)
-* [modding](#modding)
 * [tmodloader](#tmodloader)
 * [webdriver](#webdriver)
 * [maya](#maya)
@@ -1172,10 +1189,14 @@
 * [llama-cpp](#llama-cpp)
 * [ink](#ink)
 * [opentui](#opentui)
+* [devsecops](#devsecops)
 * [encrypted](#encrypted)
+* [end-to-end-encryption](#end-to-end-encryption)
+* [environment-variables](#environment-variables)
 * [gdpr-compliant](#gdpr-compliant)
 * [project-management](#project-management)
 * [secret-manager](#secret-manager)
+* [secrets-management](#secrets-management)
 * [zero-knowledge](#zero-knowledge)
 * [cicd](#cicd)
 * [cloudformation](#cloudformation)
@@ -1303,7 +1324,6 @@
 * [profiling](#profiling)
 * [analyzer](#analyzer)
 * [bundle](#bundle)
-* [explorer](#explorer)
 * [metro](#metro)
 * [sourcemap](#sourcemap)
 * [visualizer](#visualizer)
@@ -1827,7 +1847,6 @@
 * [appsec](#appsec)
 * [ci-cd](#ci-cd)
 * [cybersecurity](#cybersecurity)
-* [devsecops](#devsecops)
 * [ethical-hacking](#ethical-hacking)
 * [offensive-security](#offensive-security)
 * [owasp](#owasp)
@@ -2552,6 +2571,7 @@
 * [rspack](#rspack)
 * [rstack](#rstack)
 * [web-performance](#web-performance)
+* [ansi](#ansi)
 * [code-block](#code-block)
 * [highlight](#highlight)
 * [highlighter](#highlighter)
@@ -2803,7 +2823,6 @@
 * [task-scheduler](#task-scheduler)
 * [throttling](#throttling)
 * [yup](#yup)
-* [end-to-end-encryption](#end-to-end-encryption)
 * [reactive](#reactive)
 * [physics-engine](#physics-engine)
 * [rigid-bodies](#rigid-bodies)
@@ -3485,11 +3504,9 @@
 * [gpt-4o](#gpt-4o)
 * [minifier](#minifier)
 * [transpiler](#transpiler)
-* [environment-variables](#environment-variables)
 * [leak-detection](#leak-detection)
 * [secret-sharing](#secret-sharing)
 * [secrets-detection](#secrets-detection)
-* [secrets-management](#secrets-management)
 * [webkit](#webkit)
 * [component-playground](#component-playground)
 * [live](#live)
@@ -4343,7 +4360,6 @@
 * [conditions](#conditions)
 * [exhaustive](#exhaustive)
 * [type-inference](#type-inference)
-* [mod](#mod)
 * [vendetta](#vendetta)
 * [vendetta-plugins](#vendetta-plugins)
 * [async-functions](#async-functions)
@@ -4622,6 +4638,202 @@
 * [create-react-app](#create-react-app)
 * [ethers](#ethers)
 * [scaffoldeth](#scaffoldeth)
+
+## explorer
+
+* [Two-Play/openRAGE](https://github.com/Two-Play/openRAGE) - OpenIV alternative for Windows, Linux and Mac. Open-source explorer and modding toolkit for RAGE engine games (GTA VI, GTA V, GTA IV, RDR2)
+
+* [expo/atlas](https://github.com/expo/atlas) - Visualize React Native bundles to understand and optimize your app.
+
+* [algorandfoundation/algokit-lora](https://github.com/algorandfoundation/algokit-lora) -
+
+## grand-theft-auto
+
+* [Two-Play/openRAGE](https://github.com/Two-Play/openRAGE) - OpenIV alternative for Windows, Linux and Mac. Open-source explorer and modding toolkit for RAGE engine games (GTA VI, GTA V, GTA IV, RDR2)
+
+## gta
+
+* [Two-Play/openRAGE](https://github.com/Two-Play/openRAGE) - OpenIV alternative for Windows, Linux and Mac. Open-source explorer and modding toolkit for RAGE engine games (GTA VI, GTA V, GTA IV, RDR2)
+
+## gta-vi-pc
+
+* [Two-Play/openRAGE](https://github.com/Two-Play/openRAGE) - OpenIV alternative for Windows, Linux and Mac. Open-source explorer and modding toolkit for RAGE engine games (GTA VI, GTA V, GTA IV, RDR2)
+
+## gta5-toolkit
+
+* [Two-Play/openRAGE](https://github.com/Two-Play/openRAGE) - OpenIV alternative for Windows, Linux and Mac. Open-source explorer and modding toolkit for RAGE engine games (GTA VI, GTA V, GTA IV, RDR2)
+
+## gta6
+
+* [Two-Play/openRAGE](https://github.com/Two-Play/openRAGE) - OpenIV alternative for Windows, Linux and Mac. Open-source explorer and modding toolkit for RAGE engine games (GTA VI, GTA V, GTA IV, RDR2)
+
+## linux
+
+* [Two-Play/openRAGE](https://github.com/Two-Play/openRAGE) - OpenIV alternative for Windows, Linux and Mac. Open-source explorer and modding toolkit for RAGE engine games (GTA VI, GTA V, GTA IV, RDR2)
+
+* [Derrors/iphone-control](https://github.com/Derrors/iphone-control) - One Rust binary for Linux and macOS. Controls iPhones and iPads over USB or Wi-Fi. No Xcode, no paid developer account, no jailbreak. From iOS 27 on, no Apple ID either.
+
+* [anshpay/simbox](https://github.com/anshpay/simbox) - Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.
+
+* [ardia-browser/ardia](https://github.com/ardia-browser/ardia) - Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.
+
+* [Microck/raft](https://github.com/Microck/raft) - self-hosted persistent Linux workspaces. open-source alternative to boat.dev
+
+* [expo/exact](https://github.com/expo/exact) - Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms.
+
+* [shinyobjectz/raea](https://github.com/shinyobjectz/raea) - Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.
+
+* [tembo/voxl](https://github.com/tembo/voxl) - extremely fast web remote desktop streaming
+
+* [xtool-org/xtool](https://github.com/xtool-org/xtool) - Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.
+
+* [xevrion/hatchzip](https://github.com/xevrion/hatchzip) - HatchZip is a free, open-source archive extractor for Windows, macOS and Linux that extracts ZIP, 7z, RAR, tar and split archives in place, so it needs free space for the extracted files only. Desktop app and CLI.
+
+* [anomalyco/hex](https://github.com/anomalyco/hex) - Local voice dictation for mac, windows and linux
+
+* [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
+
+* [agent0ai/agent-zero](https://github.com/agent0ai/agent-zero) - Agent Zero AI framework
+
+* [vicinaehq/vicinae](https://github.com/vicinaehq/vicinae) - A focused launcher for your desktop - native, fast, extensible
+
+* [agalwood/Motrix](https://github.com/agalwood/Motrix) - A full-featured download manager.
+
+* [getpaseo/paseo](https://github.com/getpaseo/paseo) - Orchestrate multiple coding agents from desktop and mobile
+
+* [warpdotdev/warp](https://github.com/warpdotdev/warp) - Warp is an agentic development environment, born out of the terminal.
+
+* [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) - Create polished demo videos without editing skills. Mac/Windows/Linux
+
+* [lifo-sh/lifo](https://github.com/lifo-sh/lifo) - A browser-native operating system. Unix/Linux reimagined where the browser IS the kernel and Web APIs ARE syscalls. 60+ commands, bash-like shell, virtual filesystem, and IndexedDB persistence.
+
+* [OutlineFoundation/outline-apps](https://github.com/OutlineFoundation/outline-apps) - Outline Client and Manager. Outline Manager makes it easy to create your own VPN server. Outline Client lets you share access to your VPN with anyone in your network, giving them access to the free and open internet.
+
+* [runtipi/runtipi](https://github.com/runtipi/runtipi) - Runtipi is a homeserver for everyone! One command setup, one click installs for your favorites self-hosted apps. ✨
+
+* [espanso/espanso](https://github.com/espanso/espanso) - A Privacy-first, Cross-platform Text Expander written in Rust
+
+* [jtroo/kanata](https://github.com/jtroo/kanata) - Improve keyboard comfort and usability with advanced customization
+
+* [sxyazi/yazi](https://github.com/sxyazi/yazi) - 💥 Blazing fast terminal file manager written in Rust, based on async I/O.
+
+* [wailsapp/wails](https://github.com/wailsapp/wails) - Create beautiful applications using Go
+
+* [TheR1D/shell\_gpt](https://github.com/TheR1D/shell_gpt) - A command-line productivity tool powered by AI large language models like GPT-5, will help you accomplish your tasks faster and more efficiently.
+
+* [tw93/Pake](https://github.com/tw93/Pake) - Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.
+
+* [orbstack/orbstack](https://github.com/orbstack/orbstack) - Fast, light, simple Docker containers & Linux machines
+
+* [podman-container-tools/podman](https://github.com/podman-container-tools/podman) - Podman: A tool for managing OCI containers and pods.
+
+* [spicetify/cli](https://github.com/spicetify/cli) - Command-line tool to customize Spotify client. Supports Windows, macOS, and Linux.
+
+* [electron/forge](https://github.com/electron/forge) - :electron: A complete tool for building and publishing Electron applications
+
+* [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) - A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.
+
+* [jlevy/the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line) - Master the command line, in one page
+
+## mod
+
+* [Two-Play/openRAGE](https://github.com/Two-Play/openRAGE) - OpenIV alternative for Windows, Linux and Mac. Open-source explorer and modding toolkit for RAGE engine games (GTA VI, GTA V, GTA IV, RDR2)
+
+* [Vendicated/Vencord](https://github.com/Vendicated/Vencord) - The cutest Discord modification
+
+## modding
+
+* [Two-Play/openRAGE](https://github.com/Two-Play/openRAGE) - OpenIV alternative for Windows, Linux and Mac. Open-source explorer and modding toolkit for RAGE engine games (GTA VI, GTA V, GTA IV, RDR2)
+
+* [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) - Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.
+
+## modifications
+
+* [Two-Play/openRAGE](https://github.com/Two-Play/openRAGE) - OpenIV alternative for Windows, Linux and Mac. Open-source explorer and modding toolkit for RAGE engine games (GTA VI, GTA V, GTA IV, RDR2)
+
+## openiv
+
+* [Two-Play/openRAGE](https://github.com/Two-Play/openRAGE) - OpenIV alternative for Windows, Linux and Mac. Open-source explorer and modding toolkit for RAGE engine games (GTA VI, GTA V, GTA IV, RDR2)
+
+## openiv-alternative
+
+* [Two-Play/openRAGE](https://github.com/Two-Play/openRAGE) - OpenIV alternative for Windows, Linux and Mac. Open-source explorer and modding toolkit for RAGE engine games (GTA VI, GTA V, GTA IV, RDR2)
+
+## rdr2
+
+* [Two-Play/openRAGE](https://github.com/Two-Play/openRAGE) - OpenIV alternative for Windows, Linux and Mac. Open-source explorer and modding toolkit for RAGE engine games (GTA VI, GTA V, GTA IV, RDR2)
+
+## red-dead-redemption2
+
+* [Two-Play/openRAGE](https://github.com/Two-Play/openRAGE) - OpenIV alternative for Windows, Linux and Mac. Open-source explorer and modding toolkit for RAGE engine games (GTA VI, GTA V, GTA IV, RDR2)
+
+## rockstargames
+
+* [Two-Play/openRAGE](https://github.com/Two-Play/openRAGE) - OpenIV alternative for Windows, Linux and Mac. Open-source explorer and modding toolkit for RAGE engine games (GTA VI, GTA V, GTA IV, RDR2)
+
+## rpf
+
+* [Two-Play/openRAGE](https://github.com/Two-Play/openRAGE) - OpenIV alternative for Windows, Linux and Mac. Open-source explorer and modding toolkit for RAGE engine games (GTA VI, GTA V, GTA IV, RDR2)
+
+## rpf-archive
+
+* [Two-Play/openRAGE](https://github.com/Two-Play/openRAGE) - OpenIV alternative for Windows, Linux and Mac. Open-source explorer and modding toolkit for RAGE engine games (GTA VI, GTA V, GTA IV, RDR2)
+
+## rpf9
+
+* [Two-Play/openRAGE](https://github.com/Two-Play/openRAGE) - OpenIV alternative for Windows, Linux and Mac. Open-source explorer and modding toolkit for RAGE engine games (GTA VI, GTA V, GTA IV, RDR2)
+
+## windows
+
+* [Two-Play/openRAGE](https://github.com/Two-Play/openRAGE) - OpenIV alternative for Windows, Linux and Mac. Open-source explorer and modding toolkit for RAGE engine games (GTA VI, GTA V, GTA IV, RDR2)
+
+* [ardia-browser/ardia](https://github.com/ardia-browser/ardia) - Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.
+
+* [shinyobjectz/raea](https://github.com/shinyobjectz/raea) - Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.
+
+* [tembo/voxl](https://github.com/tembo/voxl) - extremely fast web remote desktop streaming
+
+* [xtool-org/xtool](https://github.com/xtool-org/xtool) - Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.
+
+* [xevrion/hatchzip](https://github.com/xevrion/hatchzip) - HatchZip is a free, open-source archive extractor for Windows, macOS and Linux that extracts ZIP, 7z, RAR, tar and split archives in place, so it needs free space for the extracted files only. Desktop app and CLI.
+
+* [trycua/cua](https://github.com/trycua/cua) - Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.
+
+* [appium/appium](https://github.com/appium/appium) - Cross-platform automation framework for all kinds of apps, built on top of the W3C WebDriver protocol
+
+* [vicinaehq/vicinae](https://github.com/vicinaehq/vicinae) - A focused launcher for your desktop - native, fast, extensible
+
+* [agalwood/Motrix](https://github.com/agalwood/Motrix) - A full-featured download manager.
+
+* [getpaseo/paseo](https://github.com/getpaseo/paseo) - Orchestrate multiple coding agents from desktop and mobile
+
+* [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) - Create polished demo videos without editing skills. Mac/Windows/Linux
+
+* [tw93/Mole](https://github.com/tw93/Mole) - 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.
+
+* [productdevbook/port-killer](https://github.com/productdevbook/port-killer) - A powerful cross-platform port management tool for developers. Monitor ports, manage Kubernetes port forwards, integrate Cloudflare Tunnels, and kill processes with one click.
+
+* [OutlineFoundation/outline-apps](https://github.com/OutlineFoundation/outline-apps) - Outline Client and Manager. Outline Manager makes it easy to create your own VPN server. Outline Client lets you share access to your VPN with anyone in your network, giving them access to the free and open internet.
+
+* [espanso/espanso](https://github.com/espanso/espanso) - A Privacy-first, Cross-platform Text Expander written in Rust
+
+* [jtroo/kanata](https://github.com/jtroo/kanata) - Improve keyboard comfort and usability with advanced customization
+
+* [sxyazi/yazi](https://github.com/sxyazi/yazi) - 💥 Blazing fast terminal file manager written in Rust, based on async I/O.
+
+* [tauri-apps/window-vibrancy](https://github.com/tauri-apps/window-vibrancy) - Make your windows vibrant.
+
+* [wailsapp/wails](https://github.com/wailsapp/wails) - Create beautiful applications using Go
+
+* [dockur/windows](https://github.com/dockur/windows) - Windows inside a Docker container.
+
+* [tw93/Pake](https://github.com/tw93/Pake) - Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.
+
+* [spicetify/cli](https://github.com/spicetify/cli) - Command-line tool to customize Spotify client. Supports Windows, macOS, and Linux.
+
+* [electron/forge](https://github.com/electron/forge) - :electron: A complete tool for building and publishing Electron applications
+
+* [jlevy/the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line) - Master the command line, in one page
 
 ## ai-agents
 
@@ -4912,6 +5124,8 @@
 * [coollabsio/jean](https://github.com/coollabsio/jean) - A dev environment for AI agents.
 
 * [getpaseo/paseo](https://github.com/getpaseo/paseo) - Orchestrate multiple coding agents from desktop and mobile
+
+* [heycupola/relic](https://github.com/heycupola/relic) - End-to-end encrypted secret manager for developers and AI coding agents. Run tests via CLI or MCP without pasting your .env into chat.
 
 * [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) - Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.
 
@@ -5425,7 +5639,7 @@
 
 * [jakubkrehel/skills](https://github.com/jakubkrehel/skills) - A collection of agent skills that help you build great interfaces.
 
-* [Runeicons/runeicons](https://github.com/Runeicons/runeicons) - Open-source icon library: 350+ icons in 900+ variants across five styles (outline, duotone, fill, pixelated, glass), a browser editor, 1,100+ brand logos, and packages for React, Vue, Svelte, Astro, React Native, Flutter, Figma, VS Code and MCP.
+* [Runeicons/runeicons](https://github.com/Runeicons/runeicons) - An open-source icon library with five distinct styles, a built-in SVG editor, and brand logos.
 
 * [Hona/openeval](https://github.com/Hona/openeval) - Typed prompt-and-judge SDK, CLI, and evidence viewer for agent evaluations
 
@@ -6923,72 +7137,6 @@
 
 * [tddworks/baguette](https://github.com/tddworks/baguette) - Headless control for iOS simulators, real iPhones and Android emulators — 3D models, taps, swipes, multi-finger gestures, 60 fps streaming, and a multi-device farm
 
-## linux
-
-* [Derrors/iphone-control](https://github.com/Derrors/iphone-control) - One Rust binary for Linux and macOS. Controls iPhones and iPads over USB or Wi-Fi. No Xcode, no paid developer account, no jailbreak. From iOS 27 on, no Apple ID either.
-
-* [anshpay/simbox](https://github.com/anshpay/simbox) - Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.
-
-* [ardia-browser/ardia](https://github.com/ardia-browser/ardia) - Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.
-
-* [Microck/raft](https://github.com/Microck/raft) - self-hosted persistent Linux workspaces. open-source alternative to boat.dev
-
-* [expo/exact](https://github.com/expo/exact) - Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms.
-
-* [shinyobjectz/raea](https://github.com/shinyobjectz/raea) - Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.
-
-* [tembo/voxl](https://github.com/tembo/voxl) - extremely fast web remote desktop streaming
-
-* [xtool-org/xtool](https://github.com/xtool-org/xtool) - Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.
-
-* [xevrion/hatchzip](https://github.com/xevrion/hatchzip) - HatchZip is a free, open-source archive extractor for Windows, macOS and Linux that extracts ZIP, 7z, RAR, tar and split archives in place, so it needs free space for the extracted files only. Desktop app and CLI.
-
-* [anomalyco/hex](https://github.com/anomalyco/hex) - Local voice dictation for mac, windows and linux
-
-* [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
-
-* [agent0ai/agent-zero](https://github.com/agent0ai/agent-zero) - Agent Zero AI framework
-
-* [vicinaehq/vicinae](https://github.com/vicinaehq/vicinae) - A focused launcher for your desktop - native, fast, extensible
-
-* [agalwood/Motrix](https://github.com/agalwood/Motrix) - A full-featured download manager.
-
-* [getpaseo/paseo](https://github.com/getpaseo/paseo) - Orchestrate multiple coding agents from desktop and mobile
-
-* [warpdotdev/warp](https://github.com/warpdotdev/warp) - Warp is an agentic development environment, born out of the terminal.
-
-* [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) - Create polished demo videos without editing skills. Mac/Windows/Linux
-
-* [lifo-sh/lifo](https://github.com/lifo-sh/lifo) - A browser-native operating system. Unix/Linux reimagined where the browser IS the kernel and Web APIs ARE syscalls. 60+ commands, bash-like shell, virtual filesystem, and IndexedDB persistence.
-
-* [OutlineFoundation/outline-apps](https://github.com/OutlineFoundation/outline-apps) - Outline Client and Manager. Outline Manager makes it easy to create your own VPN server. Outline Client lets you share access to your VPN with anyone in your network, giving them access to the free and open internet.
-
-* [runtipi/runtipi](https://github.com/runtipi/runtipi) - Runtipi is a homeserver for everyone! One command setup, one click installs for your favorites self-hosted apps. ✨
-
-* [espanso/espanso](https://github.com/espanso/espanso) - A Privacy-first, Cross-platform Text Expander written in Rust
-
-* [jtroo/kanata](https://github.com/jtroo/kanata) - Improve keyboard comfort and usability with advanced customization
-
-* [sxyazi/yazi](https://github.com/sxyazi/yazi) - 💥 Blazing fast terminal file manager written in Rust, based on async I/O.
-
-* [wailsapp/wails](https://github.com/wailsapp/wails) - Create beautiful applications using Go
-
-* [TheR1D/shell\_gpt](https://github.com/TheR1D/shell_gpt) - A command-line productivity tool powered by AI large language models like GPT-5, will help you accomplish your tasks faster and more efficiently.
-
-* [tw93/Pake](https://github.com/tw93/Pake) - Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.
-
-* [orbstack/orbstack](https://github.com/orbstack/orbstack) - Fast, light, simple Docker containers & Linux machines
-
-* [podman-container-tools/podman](https://github.com/podman-container-tools/podman) - Podman: A tool for managing OCI containers and pods.
-
-* [spicetify/cli](https://github.com/spicetify/cli) - Command-line tool to customize Spotify client. Supports Windows, macOS, and Linux.
-
-* [electron/forge](https://github.com/electron/forge) - :electron: A complete tool for building and publishing Electron applications
-
-* [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) - A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.
-
-* [jlevy/the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line) - Master the command line, in one page
-
 ## macos
 
 * [Derrors/iphone-control](https://github.com/Derrors/iphone-control) - One Rust binary for Linux and macOS. Controls iPhones and iPads over USB or Wi-Fi. No Xcode, no paid developer account, no jailbreak. From iOS 27 on, no Apple ID either.
@@ -7218,6 +7366,8 @@
 * [Remocn/remocn](https://github.com/Remocn/remocn) - Production-ready animations, transitions, backgrounds, and scenes for Remotion
 
 * [MinishLab/semble](https://github.com/MinishLab/semble) - Fast and Accurate Code Search for Agents. Uses 99% fewer tokens than grep+read
+
+* [heycupola/relic](https://github.com/heycupola/relic) - End-to-end encrypted secret manager for developers and AI coding agents. Run tests via CLI or MCP without pasting your .env into chat.
 
 * [getsentry/MobileBuildMCP](https://github.com/getsentry/MobileBuildMCP) - A Model Context Protocol (MCP) server and CLI that provides tools for agent use when working on iOS and macOS projects.
 
@@ -7599,6 +7749,8 @@
 
 * [web-infra-dev/rspack](https://github.com/web-infra-dev/rspack) - Fast Rust-based bundler for the web with a modernized webpack API 🦀
 
+* [huozhi/sugar-high](https://github.com/huozhi/sugar-high) - Tiny syntax highlighter for the web and the terminal.
+
 * [shadcnblocks/kibo](https://github.com/shadcnblocks/kibo) - A custom registry of composable, accessible and extensible components designed for use with shadcn/ui. Free and open source, forever.
 
 * [zap-studio/monorepo](https://github.com/zap-studio/monorepo) - Type-safe, framework-agnostic, composable, and tree-shakeable TypeScript libraries for the web.
@@ -7893,7 +8045,7 @@
 
 * [timothymiller/t4-app](https://github.com/timothymiller/t4-app) - Full stack meta-framework for building iOS, Android, and Progressive Web Apps with Tamagui and deploying to Cloudflare.
 
-* [Effect-TS/effect](https://github.com/Effect-TS/effect) - Build production-ready applications in TypeScript
+* [Effect-TS/effect](https://github.com/Effect-TS/effect) - Production-ready TypeScript for the AI era.
 
 * [webpro-nl/knip](https://github.com/webpro-nl/knip) - ✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects. Knip it before you ship it!
 
@@ -8103,7 +8255,7 @@
 
 * [ndragun92/gamedev-craft](https://github.com/ndragun92/gamedev-craft) - Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real games. Compatible with Claude Code, Codex and other AI agents.
 
-* [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) - Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.
+* [cayden970207/nb3-pixel-craft](https://github.com/cayden970207/nb3-pixel-craft) - Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.
 
 * [iamtechartist/pixel-art-lightning-farm](https://github.com/iamtechartist/pixel-art-lightning-farm) - Lightning Farm: a 3D diorama drawn live as pixel art in three.js. Low-res render, depth and normal outlines, a 48-colour palette with ordered dither. Full source, the model and the Blender script that builds it. MIT.
 
@@ -9095,17 +9247,17 @@
 
 ## agent-skill
 
-* [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) - Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.
+* [cayden970207/nb3-pixel-craft](https://github.com/cayden970207/nb3-pixel-craft) - Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.
 
 * [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) - A privacy-first app that strips AI watermarks from content you own.
 
 ## cc0
 
-* [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) - Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.
+* [cayden970207/nb3-pixel-craft](https://github.com/cayden970207/nb3-pixel-craft) - Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.
 
 ## godot
 
-* [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) - Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.
+* [cayden970207/nb3-pixel-craft](https://github.com/cayden970207/nb3-pixel-craft) - Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.
 
 * [hi-godot/godot-ai](https://github.com/hi-godot/godot-ai) - Production-grade MCP server and AI tools for the Godot engine. A Snap to install. Totally free and fun.
 
@@ -9119,21 +9271,21 @@
 
 ## indie-game
 
-* [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) - Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.
+* [cayden970207/nb3-pixel-craft](https://github.com/cayden970207/nb3-pixel-craft) - Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.
 
 ## isometric
 
-* [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) - Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.
+* [cayden970207/nb3-pixel-craft](https://github.com/cayden970207/nb3-pixel-craft) - Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.
 
 ## nano-banana-3
 
-* [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) - Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.
+* [cayden970207/nb3-pixel-craft](https://github.com/cayden970207/nb3-pixel-craft) - Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.
 
 * [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) - LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台
 
 ## pixel-art
 
-* [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) - Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.
+* [cayden970207/nb3-pixel-craft](https://github.com/cayden970207/nb3-pixel-craft) - Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.
 
 * [iamtechartist/pixel-art-lightning-farm](https://github.com/iamtechartist/pixel-art-lightning-farm) - Lightning Farm: a 3D diorama drawn live as pixel art in three.js. Low-res render, depth and normal outlines, a 48-colour palette with ordered dither. Full source, the model and the Blender script that builds it. MIT.
 
@@ -9141,11 +9293,11 @@
 
 ## sprite-sheet
 
-* [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) - Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.
+* [cayden970207/nb3-pixel-craft](https://github.com/cayden970207/nb3-pixel-craft) - Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.
 
 ## top-down
 
-* [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) - Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.
+* [cayden970207/nb3-pixel-craft](https://github.com/cayden970207/nb3-pixel-craft) - Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.
 
 ## answer-set-programming
 
@@ -9491,7 +9643,7 @@
 
 * [ariakit/ariakit](https://github.com/ariakit/ariakit) - Toolkit with accessible components, styles, and examples for your next web app
 
-* [huozhi/sugar-high](https://github.com/huozhi/sugar-high) - Super lightweight code syntax highlighter solution
+* [huozhi/sugar-high](https://github.com/huozhi/sugar-high) - Tiny syntax highlighter for the web and the terminal.
 
 * [starwind-ui/starwind-ui](https://github.com/starwind-ui/starwind-ui) - 55 framework-portable UI components for Astro, React Vue, and Svelte. Install accessible Tailwind CSS components as source you own, backed by a shared framework-neutral Runtime.
 
@@ -10331,7 +10483,7 @@
 
 * [verdaccio/verdaccio](https://github.com/verdaccio/verdaccio) - A lightweight Node.js private proxy registry
 
-* [Effect-TS/effect](https://github.com/Effect-TS/effect) - Build production-ready applications in TypeScript
+* [Effect-TS/effect](https://github.com/Effect-TS/effect) - Production-ready TypeScript for the AI era.
 
 * [remotion-dev/remotion](https://github.com/remotion-dev/remotion) - 🎥      Make videos programmatically with React
 
@@ -11356,56 +11508,6 @@
 ## ublock-origin
 
 * [ardia-browser/ardia](https://github.com/ardia-browser/ardia) - Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.
-
-## windows
-
-* [ardia-browser/ardia](https://github.com/ardia-browser/ardia) - Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.
-
-* [shinyobjectz/raea](https://github.com/shinyobjectz/raea) - Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.
-
-* [tembo/voxl](https://github.com/tembo/voxl) - extremely fast web remote desktop streaming
-
-* [xtool-org/xtool](https://github.com/xtool-org/xtool) - Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.
-
-* [xevrion/hatchzip](https://github.com/xevrion/hatchzip) - HatchZip is a free, open-source archive extractor for Windows, macOS and Linux that extracts ZIP, 7z, RAR, tar and split archives in place, so it needs free space for the extracted files only. Desktop app and CLI.
-
-* [trycua/cua](https://github.com/trycua/cua) - Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.
-
-* [appium/appium](https://github.com/appium/appium) - Cross-platform automation framework for all kinds of apps, built on top of the W3C WebDriver protocol
-
-* [vicinaehq/vicinae](https://github.com/vicinaehq/vicinae) - A focused launcher for your desktop - native, fast, extensible
-
-* [agalwood/Motrix](https://github.com/agalwood/Motrix) - A full-featured download manager.
-
-* [getpaseo/paseo](https://github.com/getpaseo/paseo) - Orchestrate multiple coding agents from desktop and mobile
-
-* [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) - Create polished demo videos without editing skills. Mac/Windows/Linux
-
-* [tw93/Mole](https://github.com/tw93/Mole) - 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.
-
-* [productdevbook/port-killer](https://github.com/productdevbook/port-killer) - A powerful cross-platform port management tool for developers. Monitor ports, manage Kubernetes port forwards, integrate Cloudflare Tunnels, and kill processes with one click.
-
-* [OutlineFoundation/outline-apps](https://github.com/OutlineFoundation/outline-apps) - Outline Client and Manager. Outline Manager makes it easy to create your own VPN server. Outline Client lets you share access to your VPN with anyone in your network, giving them access to the free and open internet.
-
-* [espanso/espanso](https://github.com/espanso/espanso) - A Privacy-first, Cross-platform Text Expander written in Rust
-
-* [jtroo/kanata](https://github.com/jtroo/kanata) - Improve keyboard comfort and usability with advanced customization
-
-* [sxyazi/yazi](https://github.com/sxyazi/yazi) - 💥 Blazing fast terminal file manager written in Rust, based on async I/O.
-
-* [tauri-apps/window-vibrancy](https://github.com/tauri-apps/window-vibrancy) - Make your windows vibrant.
-
-* [wailsapp/wails](https://github.com/wailsapp/wails) - Create beautiful applications using Go
-
-* [dockur/windows](https://github.com/dockur/windows) - Windows inside a Docker container.
-
-* [tw93/Pake](https://github.com/tw93/Pake) - Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.
-
-* [spicetify/cli](https://github.com/spicetify/cli) - Command-line tool to customize Spotify client. Supports Windows, macOS, and Linux.
-
-* [electron/forge](https://github.com/electron/forge) - :electron: A complete tool for building and publishing Electron applications
-
-* [jlevy/the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line) - Master the command line, in one page
 
 ## godot-plugin
 
@@ -12589,6 +12691,8 @@
 
 * [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode) - Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.
 
+* [huozhi/sugar-high](https://github.com/huozhi/sugar-high) - Tiny syntax highlighter for the web and the terminal.
+
 * [unjs/consola](https://github.com/unjs/consola) - 🐨 Elegant Console Logger for Node.js and Browser
 
 * [lukeed/mri](https://github.com/lukeed/mri) - Quickly scan for CLI flags and arguments
@@ -12659,7 +12763,7 @@
 
 * [timothymiller/t4-app](https://github.com/timothymiller/t4-app) - Full stack meta-framework for building iOS, Android, and Progressive Web Apps with Tamagui and deploying to Cloudflare.
 
-* [Effect-TS/effect](https://github.com/Effect-TS/effect) - Build production-ready applications in TypeScript
+* [Effect-TS/effect](https://github.com/Effect-TS/effect) - Production-ready TypeScript for the AI era.
 
 * [sandworm-hq/sandworm-audit](https://github.com/sandworm-hq/sandworm-audit) - Security & License Compliance For Your App's Dependencies 🪱
 
@@ -13212,6 +13316,8 @@
 * [TanStack/ai](https://github.com/TanStack/ai) - 🤖 Type-safe, provider-agnostic TypeScript AI SDK for streaming chat, tool calling, agents, and multimodal apps across OpenAI, Anthropic, Gemini, React, Vue, Svelte, and Solid.
 
 * [darkresearch/generative-ui](https://github.com/darkresearch/generative-ui) - Tools and templates for building generative UI applications. Mobile-first, optimized for Expo.
+
+* [huozhi/sugar-high](https://github.com/huozhi/sugar-high) - Tiny syntax highlighter for the web and the terminal.
 
 * [vercel/streamdown](https://github.com/vercel/streamdown) - A drop-in replacement for react-markdown, designed for AI-powered streaming.
 
@@ -15211,7 +15317,7 @@
 
 * [highlight/highlight](https://github.com/highlight/highlight) - highlight.io: The open source, full-stack monitoring platform. Error monitoring, session replay, logging, distributed tracing, and more.
 
-* [Effect-TS/effect](https://github.com/Effect-TS/effect) - Build production-ready applications in TypeScript
+* [Effect-TS/effect](https://github.com/Effect-TS/effect) - Production-ready TypeScript for the AI era.
 
 ## opentelemetry
 
@@ -15221,7 +15327,7 @@
 
 * [traefik/traefik](https://github.com/traefik/traefik) - The Cloud Native Application Proxy
 
-* [Effect-TS/effect](https://github.com/Effect-TS/effect) - Build production-ready applications in TypeScript
+* [Effect-TS/effect](https://github.com/Effect-TS/effect) - Production-ready TypeScript for the AI era.
 
 ## opentelemetry-javascript
 
@@ -15667,6 +15773,8 @@
 
 * [anomalyco/opentui](https://github.com/anomalyco/opentui) - OpenTUI is a library to build terminal user interfaces (TUI)
 
+* [huozhi/sugar-high](https://github.com/huozhi/sugar-high) - Tiny syntax highlighter for the web and the terminal.
+
 * [zellij-org/zellij](https://github.com/zellij-org/zellij) - A terminal workspace with batteries included
 
 * [unjs/consola](https://github.com/unjs/consola) - 🐨 Elegant Console Logger for Node.js and Browser
@@ -15700,8 +15808,6 @@
 ## security
 
 * [CapSoftware/Sandchest](https://github.com/CapSoftware/Sandchest) - Add a hacker to your team.
-
-* [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 
 * [dmno-dev/varlock](https://github.com/dmno-dev/varlock) - AI-safe .env files: Schemas for agents, Secrets for humans.
 
@@ -17277,6 +17383,10 @@
 
 * [photon-hq/spectrum-ts](https://github.com/photon-hq/spectrum-ts) - Bring agents to any interfaces
 
+## blood
+
+* [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
+
 ## cpp
 
 * [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
@@ -17772,10 +17882,6 @@
 * [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) - Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.
 
 ## game-modding
-
-* [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) - Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.
-
-## modding
 
 * [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) - Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.
 
@@ -19809,7 +19915,7 @@
 
 * [kitlangton/visual-effect](https://github.com/kitlangton/visual-effect) - Interactive Effect Visualizations
 
-* [Effect-TS/effect](https://github.com/Effect-TS/effect) - Build production-ready applications in TypeScript
+* [Effect-TS/effect](https://github.com/Effect-TS/effect) - Production-ready TypeScript for the AI era.
 
 ## effect-ts
 
@@ -20403,7 +20509,7 @@
 
 * [web-infra-dev/rspack](https://github.com/web-infra-dev/rspack) - Fast Rust-based bundler for the web with a modernized webpack API 🦀
 
-* [huozhi/sugar-high](https://github.com/huozhi/sugar-high) - Super lightweight code syntax highlighter solution
+* [huozhi/sugar-high](https://github.com/huozhi/sugar-high) - Tiny syntax highlighter for the web and the terminal.
 
 * [unplugin/unplugin-icons](https://github.com/unplugin/unplugin-icons) - 🤹 Access thousands of icons as components on-demand universally.
 
@@ -21107,7 +21213,7 @@
 
 * [decs/typeschema](https://github.com/decs/typeschema) - 🛵 Universal adapter for TypeScript schema validation.
 
-* [Effect-TS/effect](https://github.com/Effect-TS/effect) - Build production-ready applications in TypeScript
+* [Effect-TS/effect](https://github.com/Effect-TS/effect) - Production-ready TypeScript for the AI era.
 
 * [open-circle/valibot](https://github.com/open-circle/valibot) - The modular and type safe schema library for validating structural data 🤖
 
@@ -21175,7 +21281,7 @@
 
 * [dmmulroy/better-result](https://github.com/dmmulroy/better-result) - Lightweight Result type for TypeScript with generator-based composition.
 
-* [Effect-TS/effect](https://github.com/Effect-TS/effect) - Build production-ready applications in TypeScript
+* [Effect-TS/effect](https://github.com/Effect-TS/effect) - Production-ready TypeScript for the AI era.
 
 ## logger
 
@@ -21312,6 +21418,8 @@
 ## dotenv
 
 * [dmno-dev/varlock](https://github.com/dmno-dev/varlock) - AI-safe .env files: Schemas for agents, Secrets for humans.
+
+* [heycupola/relic](https://github.com/heycupola/relic) - End-to-end encrypted secret manager for developers and AI coding agents. Run tests via CLI or MCP without pasting your .env into chat.
 
 * [dotenvx/dotenvx](https://github.com/dotenvx/dotenvx) - Secure Dotenv—from the creator of `dotenv`
 
@@ -21701,7 +21809,7 @@
 
 * [gmi-software/react-native-better-maps](https://github.com/gmi-software/react-native-better-maps) - Faster, typed maps for React Native, built on Nitro Modules
 
-* [Effect-TS/effect](https://github.com/Effect-TS/effect) - Build production-ready applications in TypeScript
+* [Effect-TS/effect](https://github.com/Effect-TS/effect) - Production-ready TypeScript for the AI era.
 
 ## geojson
 
@@ -21775,9 +21883,37 @@
 
 * [anomalyco/opentui](https://github.com/anomalyco/opentui) - OpenTUI is a library to build terminal user interfaces (TUI)
 
+## devsecops
+
+* [heycupola/relic](https://github.com/heycupola/relic) - End-to-end encrypted secret manager for developers and AI coding agents. Run tests via CLI or MCP without pasting your .env into chat.
+
+* [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) - Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
+
+* [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) - Find secrets with Gitleaks 🔑
+
+* [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) - Find, verify, and analyze leaked credentials
+
+* [Infisical/infisical](https://github.com/Infisical/infisical) - Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+
 ## encrypted
 
 * [heycupola/relic](https://github.com/heycupola/relic) - End-to-end encrypted secret manager for developers and AI coding agents. Run tests via CLI or MCP without pasting your .env into chat.
+
+## end-to-end-encryption
+
+* [heycupola/relic](https://github.com/heycupola/relic) - End-to-end encrypted secret manager for developers and AI coding agents. Run tests via CLI or MCP without pasting your .env into chat.
+
+* [garden-co/classic-jazz](https://github.com/garden-co/classic-jazz) - A new kind of database that's distributed across your frontend, containers, serverless functions and its own storage cloud.
+
+## environment-variables
+
+* [heycupola/relic](https://github.com/heycupola/relic) - End-to-end encrypted secret manager for developers and AI coding agents. Run tests via CLI or MCP without pasting your .env into chat.
+
+* [dmno-dev/dmno](https://github.com/dmno-dev/dmno) - The missing middleware for your configuration and secrets.
+
+* [toddbluhm/env-cmd](https://github.com/toddbluhm/env-cmd) - Setting environment variables from a file
+
+* [Infisical/infisical](https://github.com/Infisical/infisical) - Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
 
 ## gdpr-compliant
 
@@ -21798,6 +21934,14 @@
 ## secret-manager
 
 * [heycupola/relic](https://github.com/heycupola/relic) - End-to-end encrypted secret manager for developers and AI coding agents. Run tests via CLI or MCP without pasting your .env into chat.
+
+* [Infisical/infisical](https://github.com/Infisical/infisical) - Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+
+## secrets-management
+
+* [heycupola/relic](https://github.com/heycupola/relic) - End-to-end encrypted secret manager for developers and AI coding agents. Run tests via CLI or MCP without pasting your .env into chat.
+
+* [dmno-dev/dmno](https://github.com/dmno-dev/dmno) - The missing middleware for your configuration and secrets.
 
 * [Infisical/infisical](https://github.com/Infisical/infisical) - Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
 
@@ -22125,7 +22269,7 @@
 
 * [triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev) - Trigger.dev – build and deploy durable AI agents and workflows
 
-* [Effect-TS/effect](https://github.com/Effect-TS/effect) - Build production-ready applications in TypeScript
+* [Effect-TS/effect](https://github.com/Effect-TS/effect) - Production-ready TypeScript for the AI era.
 
 ## web-browser
 
@@ -22732,12 +22876,6 @@
 ## bundle
 
 * [expo/atlas](https://github.com/expo/atlas) - Visualize React Native bundles to understand and optimize your app.
-
-## explorer
-
-* [expo/atlas](https://github.com/expo/atlas) - Visualize React Native bundles to understand and optimize your app.
-
-* [algorandfoundation/algokit-lora](https://github.com/algorandfoundation/algokit-lora) -
 
 ## metro
 
@@ -25623,8 +25761,6 @@
 
 * [tambo-ai/tambo](https://github.com/tambo-ai/tambo) - \[Archived] Generative UI SDK for React
 
-* [huozhi/sugar-high](https://github.com/huozhi/sugar-high) - Super lightweight code syntax highlighter solution
-
 * [supabase/supabase-js](https://github.com/supabase/supabase-js) - An isomorphic Javascript client for Supabase. Query your Supabase database, subscribe to realtime events, upload and download files, browse typescript examples, invoke postgres functions via rpc, invoke supabase edge functions, query pgvector.
 
 * [caiogondim/fast-memoize.js](https://github.com/caiogondim/fast-memoize.js) - :rabbit2: Fastest possible memoization library
@@ -25929,16 +26065,6 @@
 
 * [crowdsecurity/crowdsec](https://github.com/crowdsecurity/crowdsec) - Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs.
 
-## devsecops
-
-* [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) - Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
-
-* [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) - Find secrets with Gitleaks 🔑
-
-* [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) - Find, verify, and analyze leaked credentials
-
-* [Infisical/infisical](https://github.com/Infisical/infisical) - Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
-
 ## ethical-hacking
 
 * [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) - Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
@@ -25994,8 +26120,6 @@
 * [tw93/MiaoYan](https://github.com/tw93/MiaoYan) - ⛷ A light, native Markdown notebook for Mac, iPhone and iPad.
 
 * [athasdev/athas](https://github.com/athasdev/athas) - A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.
-
-* [huozhi/sugar-high](https://github.com/huozhi/sugar-high) - Super lightweight code syntax highlighter solution
 
 * [voideditor/void](https://github.com/voideditor/void) -
 
@@ -26213,7 +26337,7 @@
 
 * [firecracker-microvm/firecracker](https://github.com/firecracker-microvm/firecracker) - Secure and fast microVMs for serverless computing.
 
-* [huozhi/sugar-high](https://github.com/huozhi/sugar-high) - Super lightweight code syntax highlighter solution
+* [huozhi/sugar-high](https://github.com/huozhi/sugar-high) - Tiny syntax highlighter for the web and the terminal.
 
 ## oversubscription
 
@@ -28315,8 +28439,6 @@
 
 * [athasdev/athas](https://github.com/athasdev/athas) - A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.
 
-* [huozhi/sugar-high](https://github.com/huozhi/sugar-high) - Super lightweight code syntax highlighter solution
-
 ## lightweight
 
 * [athasdev/athas](https://github.com/athasdev/athas) - A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.
@@ -29985,39 +30107,43 @@
 
 * [web-infra-dev/rspack](https://github.com/web-infra-dev/rspack) - Fast Rust-based bundler for the web with a modernized webpack API 🦀
 
+## ansi
+
+* [huozhi/sugar-high](https://github.com/huozhi/sugar-high) - Tiny syntax highlighter for the web and the terminal.
+
 ## code-block
 
-* [huozhi/sugar-high](https://github.com/huozhi/sugar-high) - Super lightweight code syntax highlighter solution
+* [huozhi/sugar-high](https://github.com/huozhi/sugar-high) - Tiny syntax highlighter for the web and the terminal.
 
 ## highlight
 
-* [huozhi/sugar-high](https://github.com/huozhi/sugar-high) - Super lightweight code syntax highlighter solution
+* [huozhi/sugar-high](https://github.com/huozhi/sugar-high) - Tiny syntax highlighter for the web and the terminal.
 
 * [inokawa/editate](https://github.com/inokawa/editate) - An experimental, type-safe, framework agnostic and small (5kB+) contenteditable state manager.
 
 ## highlighter
 
-* [huozhi/sugar-high](https://github.com/huozhi/sugar-high) - Super lightweight code syntax highlighter solution
+* [huozhi/sugar-high](https://github.com/huozhi/sugar-high) - Tiny syntax highlighter for the web and the terminal.
 
 ## remark
 
-* [huozhi/sugar-high](https://github.com/huozhi/sugar-high) - Super lightweight code syntax highlighter solution
+* [huozhi/sugar-high](https://github.com/huozhi/sugar-high) - Tiny syntax highlighter for the web and the terminal.
 
 * [shikijs/twoslash](https://github.com/shikijs/twoslash) - You take some Shiki, add a hint of TypeScript compiler, and 🎉 incredible static code samples
 
 ## remark-plugin
 
-* [huozhi/sugar-high](https://github.com/huozhi/sugar-high) - Super lightweight code syntax highlighter solution
+* [huozhi/sugar-high](https://github.com/huozhi/sugar-high) - Tiny syntax highlighter for the web and the terminal.
 
 * [shikijs/twoslash](https://github.com/shikijs/twoslash) - You take some Shiki, add a hint of TypeScript compiler, and 🎉 incredible static code samples
 
 ## syntax
 
-* [huozhi/sugar-high](https://github.com/huozhi/sugar-high) - Super lightweight code syntax highlighter solution
+* [huozhi/sugar-high](https://github.com/huozhi/sugar-high) - Tiny syntax highlighter for the web and the terminal.
 
 ## syntax-highlighting
 
-* [huozhi/sugar-high](https://github.com/huozhi/sugar-high) - Super lightweight code syntax highlighter solution
+* [huozhi/sugar-high](https://github.com/huozhi/sugar-high) - Tiny syntax highlighter for the web and the terminal.
 
 * [shikijs/shiki](https://github.com/shikijs/shiki) - A beautiful yet powerful syntax highlighter
 
@@ -31165,7 +31291,7 @@
 
 * [neondatabase/electric](https://github.com/neondatabase/electric) - The agent platform built on sync.
 
-* [Effect-TS/effect](https://github.com/Effect-TS/effect) - Build production-ready applications in TypeScript
+* [Effect-TS/effect](https://github.com/Effect-TS/effect) - Production-ready TypeScript for the AI era.
 
 ## replication
 
@@ -31230,10 +31356,6 @@
 ## yup
 
 * [TanStack/form](https://github.com/TanStack/form) - 🤖 Headless, performant, and type-safe form state management for TS/JS, React, Vue, Angular, Solid, and Lit.
-
-## end-to-end-encryption
-
-* [garden-co/classic-jazz](https://github.com/garden-co/classic-jazz) - A new kind of database that's distributed across your frontend, containers, serverless functions and its own storage cloud.
 
 ## reactive
 
@@ -31421,7 +31543,7 @@
 
 * [sxyazi/yazi](https://github.com/sxyazi/yazi) - 💥 Blazing fast terminal file manager written in Rust, based on async I/O.
 
-* [Effect-TS/effect](https://github.com/Effect-TS/effect) - Build production-ready applications in TypeScript
+* [Effect-TS/effect](https://github.com/Effect-TS/effect) - Production-ready TypeScript for the AI era.
 
 ## file-explorer
 
@@ -34387,14 +34509,6 @@
 
 * [oven-sh/bun](https://github.com/oven-sh/bun) - Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one
 
-## environment-variables
-
-* [dmno-dev/dmno](https://github.com/dmno-dev/dmno) - The missing middleware for your configuration and secrets.
-
-* [toddbluhm/env-cmd](https://github.com/toddbluhm/env-cmd) - Setting environment variables from a file
-
-* [Infisical/infisical](https://github.com/Infisical/infisical) - Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
-
 ## leak-detection
 
 * [dmno-dev/dmno](https://github.com/dmno-dev/dmno) - The missing middleware for your configuration and secrets.
@@ -34406,12 +34520,6 @@
 ## secrets-detection
 
 * [dmno-dev/dmno](https://github.com/dmno-dev/dmno) - The missing middleware for your configuration and secrets.
-
-## secrets-management
-
-* [dmno-dev/dmno](https://github.com/dmno-dev/dmno) - The missing middleware for your configuration and secrets.
-
-* [Infisical/infisical](https://github.com/Infisical/infisical) - Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
 
 ## webkit
 
@@ -38179,7 +38287,7 @@
 
 ## dependency-injection
 
-* [Effect-TS/effect](https://github.com/Effect-TS/effect) - Build production-ready applications in TypeScript
+* [Effect-TS/effect](https://github.com/Effect-TS/effect) - Production-ready TypeScript for the AI era.
 
 ## malware
 
@@ -38260,10 +38368,6 @@
 * [gvergnaud/ts-pattern](https://github.com/gvergnaud/ts-pattern) - 🎨 The exhaustive Pattern Matching library for TypeScript, with smart type inference.
 
 * [open-circle/valibot](https://github.com/open-circle/valibot) - The modular and type safe schema library for validating structural data 🤖
-
-## mod
-
-* [Vendicated/Vencord](https://github.com/Vendicated/Vencord) - The cutest Discord modification
 
 ## vendetta
 
