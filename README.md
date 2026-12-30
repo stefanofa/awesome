@@ -102,7 +102,7 @@
 
 * [onejs/team-machine](https://github.com/onejs/team-machine) - Run a fleet of coding agents across your machines
 
-* [ardia-browser/ardia](https://github.com/ardia-browser/ardia) - Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.
+* [ardia-browser/ardia](https://github.com/ardia-browser/ardia) - Free, open-source Chromium browser with a vertical sidebar, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.
 
 * [anomalyco/deadbolt](https://github.com/anomalyco/deadbolt) -
 
@@ -692,7 +692,7 @@
 
 ## TypeScript
 
-* [pontusab/hyper](https://github.com/pontusab/hyper) - Build high-performance APIs with code you own. A Bun-native TypeScript framework. Add only the components you need, customize the source, and compile your API to a native binary.
+* [pontusab/hyper](https://github.com/pontusab/hyper) - Build high-performance APIs with code you own.
 
 * [reylosql/kyber](https://github.com/reylosql/kyber) - An in-database reactivity engine & extension for live queries in Postgres
 
@@ -732,7 +732,7 @@
 
 * [anomalyco/textjs](https://github.com/anomalyco/textjs) - A React framework for apps that render in the browser console.
 
-* [shinyobjectz/raea](https://github.com/shinyobjectz/raea) - Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.
+* [shinyobjectz/raea](https://github.com/shinyobjectz/raea) - Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.
 
 * [traceloop/openllmetry-js](https://github.com/traceloop/openllmetry-js) - Sister project to OpenLLMetry, but in Typescript. Open-source observability for your LLM application, based on OpenTelemetry
 
@@ -788,7 +788,7 @@
 
 * [shader-effects-inc/shaders](https://github.com/shader-effects-inc/shaders) - The canvas where agents ship magic.
 
-* [genex-games/genex-desktop](https://github.com/genex-games/genex-desktop) - Open-source desktop app for AI-native game dev. Build in Unreal Engine, Unity, Godot, Roblox or Three.js with any AI, including local models.
+* [genex-games/genex-desktop](https://github.com/genex-games/genex-desktop) - Open-source AI app to build and play games. Build in Unreal Engine, Unity, Godot, Roblox or Three.js with any AI, including local models.
 
 * [e2e-inc/e2e](https://github.com/e2e-inc/e2e) - e2e (e2e.com) is an open source testing framework for web, mobile and desktop. Use precise locators, plain-language steps, or mix both in one test.
 
@@ -3158,7 +3158,7 @@
 
 * [Friedrich-M/UniMate](https://github.com/Friedrich-M/UniMate) - \[SIGGRAPH Asia 2026] UniMate: One Unified Model to Animate Diverse Skeletons
 
-* [scenario-labs/skills](https://github.com/scenario-labs/skills) - Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.
+* [scenario-labs/skills](https://github.com/scenario-labs/skills) - Skills that teach AI agents to make production-ready images, video, audio, and 3D through the Scenario MCP: pick the right model, price before spending, keep characters and brands consistent. Plus expert tools that drive Blender, Maya, ZBrush, 3ds Max, Photoshop, After Effects, Unreal, Unity, Godot, and Roblox Studio.
 
 * [Contrastive-LM/CLM](https://github.com/Contrastive-LM/CLM) - Contrastive Language Models (CLMs) are a new class of System One model trained with a contrastive learning objective that connects states and actions.
 
