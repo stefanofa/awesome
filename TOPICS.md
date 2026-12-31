@@ -698,8 +698,6 @@
 * [yolo26](#yolo26)
 * [yolo27](#yolo27)
 * [yolov8](#yolov8)
-* [ai-chat](#ai-chat)
-* [gemma](#gemma)
 * [gguf](#gguf)
 * [llamacpp](#llamacpp)
 * [llm-inference](#llm-inference)
@@ -1608,6 +1606,7 @@
 * [agc](#agc)
 * [apollo](#apollo)
 * [nasa](#nasa)
+* [ai-chat](#ai-chat)
 * [expo-modules](#expo-modules)
 * [flashlist](#flashlist)
 * [line-breaking](#line-breaking)
@@ -1722,8 +1721,12 @@
 * [agi](#agi)
 * [audio-recording](#audio-recording)
 * [multimodal](#multimodal)
+* [process-automation](#process-automation)
+* [process-mining](#process-mining)
 * [rewind](#rewind)
 * [screen-recording](#screen-recording)
+* [task-mining](#task-mining)
+* [workflow-discovery](#workflow-discovery)
 * [expect](#expect)
 * [ai-skills](#ai-skills)
 * [command-line](#command-line)
@@ -2753,6 +2756,7 @@
 * [ses-dashboard](#ses-dashboard)
 * [ses-monitoring](#ses-monitoring)
 * [fine-tuning](#fine-tuning)
+* [gemma](#gemma)
 * [reinforcement-learning](#reinforcement-learning)
 * [unsloth](#unsloth)
 * [nativewind](#nativewind)
@@ -5159,8 +5163,6 @@
 
 * [different-ai/openwork](https://github.com/different-ai/openwork) - The open-source alternative to Anthropic Work Suite (Claude Cowork, Duet, Claude Tag)
 
-* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer.
-
 * [elmohq/elmo](https://github.com/elmohq/elmo) - Open-source Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) platform. Track how ChatGPT, Claude, Perplexity, Gemini, Copilot, Grok, and Google AI Overviews mention and cite your brand in AI search. MIT-licensed, self-hostable, every metric auditable in code.
 
 * [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) - A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!
@@ -6603,7 +6605,7 @@
 
 * [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 
-* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer.
+* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer. QWEN. DeepSeek. Gemma. Muse
 
 * [shader-effects-inc/shaders](https://github.com/shader-effects-inc/shaders) - The canvas where agents ship magic.
 
@@ -6663,7 +6665,7 @@
 
 * [aaif-goose/goose](https://github.com/aaif-goose/goose) - an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM
 
-* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
+* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 
 * [ratel-ai/ratel](https://github.com/ratel-ai/ratel) - The continuous improvement platform for AI agents. Ratel reads every run, finds what breaks, and comes to you with the fix, already tested. Self-hosted: one app, one Postgres. Includes the TypeScript and Python SDK.
 
@@ -6809,7 +6811,7 @@
 
 * [cjpais/Handy](https://github.com/cjpais/Handy) - A free, open source, and extensible speech-to-text application that works completely offline.
 
-* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
+* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 
 * [yazinsai/OpenOats](https://github.com/yazinsai/OpenOats) - A beautiful, minimal meeting recorder for Mac. Press Start, and after Stop you get Notes and a transcript in one markdown file. On-device, free and open source.
 
@@ -7279,7 +7281,7 @@
 
 * [thumbmarkjs/thumbmarkjs](https://github.com/thumbmarkjs/thumbmarkjs) - A free, open-source javascript fingerprinting library
 
-* [seraui/seraui](https://github.com/seraui/seraui) - UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
+* [seraui/seraui](https://github.com/seraui/seraui) - Shadcn UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
 
 * [FranciscoMoretti/chat-js](https://github.com/FranciscoMoretti/chat-js) - The building blocks for your AI app
 
@@ -8775,7 +8777,7 @@
 
 * [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) - Open Source AI Platform - AI Chat with advanced features that works with every LLM
 
-* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
+* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 
 * [openstory-so/openstory](https://github.com/openstory-so/openstory) - Open-source AI-powered video sequence platform built with TanStack Start
 
@@ -8973,8 +8975,6 @@
 
 * [openai/tart](https://github.com/openai/tart) - macOS and Linux VMs on Apple Silicon to use in CI and other automations
 
-* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer.
-
 * [mizorewww/laya-mlx](https://github.com/mizorewww/laya-mlx) - Native MLX runtime for Laya typed decision models — 7–14 ms short decisions on M3 Max. No text generation, PyTorch, or cloud API.
 
 * [taigrr/spank](https://github.com/taigrr/spank) - Slap your MacBook, it yells back. Uses Apple Silicon accelerometer via IOKit HID.
@@ -9123,8 +9123,6 @@
 
 * [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) - The agent that grows with you
 
-* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
-
 * [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) - Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀
 
 ## hotels
@@ -9138,8 +9136,6 @@
 * [stablyai/orca](https://github.com/stablyai/orca) - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 
 * [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) - Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.
-
-* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 
 * [paperclipai/paperclip](https://github.com/paperclipai/paperclip) - The open-source app everyone uses to manage agents at work
 
@@ -9727,7 +9723,7 @@
 
 * [anyproto/anytype-ts](https://github.com/anyproto/anytype-ts) - Official Anytype client for MacOS, Linux, and Windows
 
-* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
+* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 
 * [berty/berty](https://github.com/berty/berty) - Berty is a secure peer-to-peer messaging app that works with or without internet access, cellular data or trust in the network
 
@@ -10311,7 +10307,7 @@
 
 * [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) - Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
 
-* [seraui/seraui](https://github.com/seraui/seraui) - UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
+* [seraui/seraui](https://github.com/seraui/seraui) - Shadcn UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
 
 * [jqueryscript/awesome-neumorphism](https://github.com/jqueryscript/awesome-neumorphism) - A curated list of awesome Neumorphism resources.
 
@@ -10398,8 +10394,6 @@
 ## ai-tools
 
 * [1276486/ZERO-X-Bypass-Jailbreak](https://github.com/1276486/ZERO-X-Bypass-Jailbreak) - ZERO-X 破甲 — AI client jailbreak & prompt-injection tool for Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / Doubao. One-click instruction injection · AI jailbreak · prompt injection · LLM security · EDR bypass · shellcode · webshell · reverse engineering · pentest · red team · Windows. | 交流群：1群 764635322 · 2群 1129853613 · 3群 1102892555
-
-* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer.
 
 * [farion1231/cc-switch](https://github.com/farion1231/cc-switch) - A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
 
@@ -10891,7 +10885,7 @@
 
 * [decaporg/decap-cms](https://github.com/decaporg/decap-cms) - A Git-based CMS for static site generators (formerly Netlify CMS)
 
-* [seraui/seraui](https://github.com/seraui/seraui) - UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
+* [seraui/seraui](https://github.com/seraui/seraui) - Shadcn UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
 
 * [TanStack/ai](https://github.com/TanStack/ai) - 🤖 Type-safe, provider-agnostic TypeScript AI SDK for streaming chat, tool calling, agents, and multimodal apps across OpenAI, Anthropic, Gemini, React, Vue, Svelte, and Solid.
 
@@ -11305,7 +11299,7 @@
 
 * [tambo-ai/tambo](https://github.com/tambo-ai/tambo) - \[Archived] Generative UI SDK for React
 
-* [seraui/seraui](https://github.com/seraui/seraui) - UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
+* [seraui/seraui](https://github.com/seraui/seraui) - Shadcn UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
 
 * [starwind-ui/starwind-ui](https://github.com/starwind-ui/starwind-ui) - 55 framework-portable UI components for Astro, React Vue, and Svelte. Install accessible Tailwind CSS components as source you own, backed by a shared framework-neutral Runtime.
 
@@ -12347,7 +12341,7 @@
 
 * [dembrandt/dembrandt](https://github.com/dembrandt/dembrandt) - Extract any website's design system in one command: DESIGN.md, design tokens, shadcn/ui and Tailwind themes. CLI and MCP server.
 
-* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer.
+* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer. QWEN. DeepSeek. Gemma. Muse
 
 * [genex-games/genex-desktop](https://github.com/genex-games/genex-desktop) - Open-source AI app to build and play games. Build in Unreal Engine, Unity, Godot, Roblox or Three.js with any AI, including local models.
 
@@ -12641,7 +12635,7 @@
 
 * [decolua/9router](https://github.com/decolua/9router) - Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.
 
-* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer.
+* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer. QWEN. DeepSeek. Gemma. Muse
 
 * [elmohq/elmo](https://github.com/elmohq/elmo) - Open-source Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) platform. Track how ChatGPT, Claude, Perplexity, Gemini, Copilot, Grok, and Google AI Overviews mention and cite your brand in AI search. MIT-licensed, self-hostable, every metric auditable in code.
 
@@ -12715,7 +12709,7 @@
 
 * [decolua/9router](https://github.com/decolua/9router) - Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.
 
-* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer.
+* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer. QWEN. DeepSeek. Gemma. Muse
 
 * [thesysdev/openui](https://github.com/thesysdev/openui) - The Open Standard for Generative UI
 
@@ -12751,7 +12745,7 @@
 
 * [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) - Open Source AI Platform - AI Chat with advanced features that works with every LLM
 
-* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
+* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 
 * [ratel-ai/ratel](https://github.com/ratel-ai/ratel) - The continuous improvement platform for AI agents. Ratel reads every run, finds what breaks, and comes to you with the fix, already tested. Self-hosted: one app, one Postgres. Includes the TypeScript and Python SDK.
 
@@ -12921,7 +12915,7 @@
 
 * [vercel-labs/open-agents](https://github.com/vercel-labs/open-agents) - An open source template for building cloud agents.
 
-* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
+* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 
 * [encoredev/encore](https://github.com/encoredev/encore) - Encore lets AI agents ship to production safely, at scale, in your own cloud.
 
@@ -13043,7 +13037,7 @@
 
 * [benjitaylor/agentation](https://github.com/benjitaylor/agentation) - The visual feedback tool for agents.
 
-* [seraui/seraui](https://github.com/seraui/seraui) - UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
+* [seraui/seraui](https://github.com/seraui/seraui) - Shadcn UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
 
 * [lakshaybhushan/vecto3d](https://github.com/lakshaybhushan/vecto3d) - A super simple tool to convert your SVG's to 3D models.
 
@@ -13115,7 +13109,7 @@
 
 * [itshover/itshover](https://github.com/itshover/itshover) - Icons that move with intent
 
-* [seraui/seraui](https://github.com/seraui/seraui) - UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
+* [seraui/seraui](https://github.com/seraui/seraui) - Shadcn UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
 
 * [SameerJS6/lina](https://github.com/SameerJS6/lina) - Drop-in shadcn/ui ScrollArea replacement (Radix/Base UI) with native touch, adaptive masks, and polished interactions.
 
@@ -13273,7 +13267,7 @@
 
 * [uni-stack/uniwind](https://github.com/uni-stack/uniwind) - From the creators of Unistyles: The fastest Tailwind bindings for React Native
 
-* [seraui/seraui](https://github.com/seraui/seraui) - UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
+* [seraui/seraui](https://github.com/seraui/seraui) - Shadcn UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
 
 * [cuquo/fast-github-poc](https://github.com/cuquo/fast-github-poc) -
 
@@ -13475,7 +13469,7 @@
 
 * [different-ai/openwork](https://github.com/different-ai/openwork) - The open-source alternative to Anthropic Work Suite (Claude Cowork, Duet, Claude Tag)
 
-* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer.
+* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer. QWEN. DeepSeek. Gemma. Muse
 
 * [farion1231/cc-switch](https://github.com/farion1231/cc-switch) - A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
 
@@ -13517,8 +13511,6 @@
 
 * [anomalyco/hex](https://github.com/anomalyco/hex) - Local voice dictation for mac, windows and linux
 
-* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer.
-
 * [openbot-hub/openbot](https://github.com/openbot-hub/openbot) - OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.
 
 * [open-software-network/os-clovy](https://github.com/open-software-network/os-clovy) - Private AI on your Mac. Chat, dictation, meeting notes, and a local agent in one open source workspace.
@@ -13533,7 +13525,7 @@
 
 * [powersync-ja/powersync-js](https://github.com/powersync-ja/powersync-js) - PowerSync client SDKs for JavaScript clients
 
-* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
+* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 
 * [yazinsai/OpenOats](https://github.com/yazinsai/OpenOats) - A beautiful, minimal meeting recorder for Mac. Press Start, and after Stop you get Notes and a transcript in one markdown file. On-device, free and open source.
 
@@ -13801,7 +13793,7 @@
 
 * [aymericzip/intlayer](https://github.com/aymericzip/intlayer) - The i18n layer for any framework. Type-Safe. Translate with AI. Edit Visually.
 
-* [seraui/seraui](https://github.com/seraui/seraui) - UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
+* [seraui/seraui](https://github.com/seraui/seraui) - Shadcn UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
 
 * [FranciscoMoretti/chat-js](https://github.com/FranciscoMoretti/chat-js) - The building blocks for your AI app
 
@@ -14185,7 +14177,7 @@
 
 * [decolua/9router](https://github.com/decolua/9router) - Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.
 
-* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer.
+* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer. QWEN. DeepSeek. Gemma. Muse
 
 * [voyager-crew/voyager](https://github.com/voyager-crew/voyager) - Enhancement suite for Gemini, AI Studio, Claude, ChatGPT & DeepSeek — plus a prompt manager for any website, DeepSeek Harness included. / 面向 Gemini、AI Studio、Claude、ChatGPT 与 DeepSeek 的增强套件；其中的提示词管理器可用于任意网站，如 DeepSeek Harness。
 
@@ -15223,7 +15215,7 @@
 
 * [pointfreeco/swift-composable-architecture](https://github.com/pointfreeco/swift-composable-architecture) - A library for building applications in a consistent and understandable way, with composition, testing, and ergonomics in mind.
 
-* [seraui/seraui](https://github.com/seraui/seraui) - UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
+* [seraui/seraui](https://github.com/seraui/seraui) - Shadcn UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
 
 * [pmndrs/uikit](https://github.com/pmndrs/uikit) - 🎨 user interfaces for react-three-fiber
 
@@ -15863,7 +15855,7 @@
 
 * [oblador/react-native-vector-icons](https://github.com/oblador/react-native-vector-icons) - Customizable Icons for React Native with support for image source and full styling.
 
-* [seraui/seraui](https://github.com/seraui/seraui) - UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
+* [seraui/seraui](https://github.com/seraui/seraui) - Shadcn UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
 
 * [jqueryscript/awesome-neumorphism](https://github.com/jqueryscript/awesome-neumorphism) - A curated list of awesome Neumorphism resources.
 
@@ -16581,8 +16573,6 @@
 
 * [ekzhang/resin](https://github.com/ekzhang/resin) - 🧱 Experimental library for building inference engines
 
-* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer.
-
 * [ollama/ollama](https://github.com/ollama/ollama) - Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
 
 ## inkling
@@ -17119,7 +17109,7 @@
 
 * [different-ai/openwork](https://github.com/different-ai/openwork) - The open-source alternative to Anthropic Work Suite (Claude Cowork, Duet, Claude Tag)
 
-* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer.
+* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer. QWEN. DeepSeek. Gemma. Muse
 
 * [genex-games/genex-desktop](https://github.com/genex-games/genex-desktop) - Open-source AI app to build and play games. Build in Unreal Engine, Unity, Godot, Roblox or Three.js with any AI, including local models.
 
@@ -17339,7 +17329,7 @@
 
 * [dlemstra/magick-wasm](https://github.com/dlemstra/magick-wasm) - The WASM library for ImageMagick
 
-* [seraui/seraui](https://github.com/seraui/seraui) - UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
+* [seraui/seraui](https://github.com/seraui/seraui) - Shadcn UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
 
 * [sakofchit/system.css](https://github.com/sakofchit/system.css) - A design system for building retro Apple interfaces
 
@@ -17951,7 +17941,7 @@
 
 * [decolua/9router](https://github.com/decolua/9router) - Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.
 
-* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer.
+* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer. QWEN. DeepSeek. Gemma. Muse
 
 * [dyad-sh/dyad](https://github.com/dyad-sh/dyad) - Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bolt alternative 🌟 Star if you like it!
 
@@ -18111,8 +18101,6 @@
 
 * [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) - Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 — object detection, instance segmentation, semantic segmentation, image classification, pose estimation, object tracking
 
-* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
-
 * [software-mansion/react-native-executorch](https://github.com/software-mansion/react-native-executorch) - High-performance, privacy-first on-device AI inference library for React Native, powered by PyTorch's ExecuTorch runtime
 
 ## deep-learning
@@ -18135,7 +18123,7 @@
 
 * [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) - Vane is an AI-powered answering engine.
 
-* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
+* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 
 * [tesseract-ocr/tesseract](https://github.com/tesseract-ocr/tesseract) - Tesseract Open Source OCR Engine (main repository)
 
@@ -18205,37 +18193,19 @@
 
 * [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) - Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 — object detection, instance segmentation, semantic segmentation, image classification, pose estimation, object tracking
 
-## ai-chat
-
-* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer.
-
-* [JubaKitiashvili/expo-pretext](https://github.com/JubaKitiashvili/expo-pretext) - Predict React Native text heights before rendering. Native TextKit/TextPaint measurement + ~0.0002ms JS layout. FlashList, streaming AI chat, typewriter, pinch-to-zoom, obstacle reflow, Dynamic Type, Expo Web. 386 tests. MIT.
-
-* [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) - Open Source AI Platform - AI Chat with advanced features that works with every LLM
-
-* [FranciscoMoretti/chat-js](https://github.com/FranciscoMoretti/chat-js) - The building blocks for your AI app
-
-## gemma
-
-* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer.
-
-* [unslothai/unsloth](https://github.com/unslothai/unsloth) - Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
-
-* [ollama/ollama](https://github.com/ollama/ollama) - Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
-
 ## gguf
 
-* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer.
+* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer. QWEN. DeepSeek. Gemma. Muse
 
 ## llamacpp
 
-* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer.
+* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer. QWEN. DeepSeek. Gemma. Muse
 
 * [janhq/jan](https://github.com/janhq/jan) - Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.
 
 ## llm-inference
 
-* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer.
+* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer. QWEN. DeepSeek. Gemma. Muse
 
 * [software-mansion/react-native-executorch](https://github.com/software-mansion/react-native-executorch) - High-performance, privacy-first on-device AI inference library for React Native, powered by PyTorch's ExecuTorch runtime
 
@@ -18243,17 +18213,17 @@
 
 ## local-ai
 
-* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer.
+* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer. QWEN. DeepSeek. Gemma. Muse
 
 * [mizorewww/laya-mlx](https://github.com/mizorewww/laya-mlx) - Native MLX runtime for Laya typed decision models — 7–14 ms short decisions on M3 Max. No text generation, PyTorch, or cloud API.
 
-* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
+* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 
 * [Neywa-Labs/mlx-vlm](https://github.com/Neywa-Labs/mlx-vlm) - MLX-VLM is a package for inference and fine-tuning of Vision Language Models (VLMs) on your Mac using MLX.
 
 ## mlx
 
-* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer.
+* [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer. QWEN. DeepSeek. Gemma. Muse
 
 * [fermionresearch/phonon](https://github.com/fermionresearch/phonon) - Phonon: open speech recognition models (Phonon-2.5, Phonon-2, Phonon-1) — CLI, CPU and CUDA images, Core ML runtime
 
@@ -19545,7 +19515,7 @@
 
 * [aymericzip/intlayer](https://github.com/aymericzip/intlayer) - The i18n layer for any framework. Type-Safe. Translate with AI. Edit Visually.
 
-* [seraui/seraui](https://github.com/seraui/seraui) - UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
+* [seraui/seraui](https://github.com/seraui/seraui) - Shadcn UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
 
 * [thebuilder/react-intersection-observer](https://github.com/thebuilder/react-intersection-observer) - React implementation of the Intersection Observer API to tell you when an element enters or leaves the viewport.
 
@@ -20231,7 +20201,7 @@
 
 * [michael-andreuzza/bearnie](https://github.com/michael-andreuzza/bearnie) - Accessible components for Astro and Tailwind CSS. Components are copied to your project. You own and control the code.
 
-* [seraui/seraui](https://github.com/seraui/seraui) - UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
+* [seraui/seraui](https://github.com/seraui/seraui) - Shadcn UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
 
 * [elevenlabs/ui](https://github.com/elevenlabs/ui) - ElevenLabs UI is a component library and custom registry built on top of shadcn/ui to help you build multimodal agents faster.
 
@@ -20361,7 +20331,7 @@
 
 * [ofou/graham-essays](https://github.com/ofou/graham-essays) - 📚 Download the full collection of Paul Graham essays in EPUB, PDF & Markdown for easy reading.
 
-* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
+* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 
 ## alt-tab
 
@@ -20947,8 +20917,6 @@
 
 * [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) - The agent that grows with you
 
-* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
-
 * [paperclipai/paperclip](https://github.com/paperclipai/paperclip) - The open-source app everyone uses to manage agents at work
 
 * [MemoriLabs/Memori](https://github.com/MemoriLabs/Memori) - Memori is agent-native memory infrastructure. A LLM-agnostic layer that turns agent execution and conversation into structured, persistent state for production systems. Built for enterprise, Memori works with the data infrastructure you already run, no rip-and-replace, and deploys across managed cloud, single-tenant cloud, VPC, and on-premises.
@@ -21091,7 +21059,7 @@
 
 * [TroyAlford/react-jsx-parser](https://github.com/TroyAlford/react-jsx-parser) - A React component which can parse JSX and output rendered React Components.
 
-* [seraui/seraui](https://github.com/seraui/seraui) - UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
+* [seraui/seraui](https://github.com/seraui/seraui) - Shadcn UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
 
 * [web-infra-dev/rspack](https://github.com/web-infra-dev/rspack) - Fast Rust-based bundler for the web with a modernized webpack API 🦀
 
@@ -22233,7 +22201,7 @@
 
 * [itshover/itshover](https://github.com/itshover/itshover) - Icons that move with intent
 
-* [seraui/seraui](https://github.com/seraui/seraui) - UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
+* [seraui/seraui](https://github.com/seraui/seraui) - Shadcn UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
 
 * [imskyleen/animate-ui](https://github.com/imskyleen/animate-ui) - Fully animated, open-source component distribution built with React, TypeScript, Tailwind CSS, Motion, and Shadcn CLI. Browse a list of components you can install, modify, and use in your projects.
 
@@ -22307,7 +22275,7 @@
 
 * [hindsightai/hindsight](https://github.com/hindsightai/hindsight) - Hindsight: Agent Memory That Learns
 
-* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
+* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 
 * [MemoriLabs/Memori](https://github.com/MemoriLabs/Memori) - Memori is agent-native memory infrastructure. A LLM-agnostic layer that turns agent execution and conversation into structured, persistent state for production systems. Built for enterprise, Memori works with the data infrastructure you already run, no rip-and-replace, and deploys across managed cloud, single-tenant cloud, VPC, and on-premises.
 
@@ -24071,7 +24039,7 @@
 
 * [turbostarter/loading-ui](https://github.com/turbostarter/loading-ui) - Spinners, loaders and loading animations for modern web apps ⏳
 
-* [seraui/seraui](https://github.com/seraui/seraui) - UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
+* [seraui/seraui](https://github.com/seraui/seraui) - Shadcn UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
 
 * [imskyleen/animate-ui](https://github.com/imskyleen/animate-ui) - Fully animated, open-source component distribution built with React, TypeScript, Tailwind CSS, Motion, and Shadcn CLI. Browse a list of components you can install, modify, and use in your projects.
 
@@ -24823,6 +24791,14 @@
 
 * [chrislgarry/Apollo-11](https://github.com/chrislgarry/Apollo-11) - Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules.
 
+## ai-chat
+
+* [JubaKitiashvili/expo-pretext](https://github.com/JubaKitiashvili/expo-pretext) - Predict React Native text heights before rendering. Native TextKit/TextPaint measurement + ~0.0002ms JS layout. FlashList, streaming AI chat, typewriter, pinch-to-zoom, obstacle reflow, Dynamic Type, Expo Web. 386 tests. MIT.
+
+* [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) - Open Source AI Platform - AI Chat with advanced features that works with every LLM
+
+* [FranciscoMoretti/chat-js](https://github.com/FranciscoMoretti/chat-js) - The building blocks for your AI app
+
 ## expo-modules
 
 * [JubaKitiashvili/expo-pretext](https://github.com/JubaKitiashvili/expo-pretext) - Predict React Native text heights before rendering. Native TextKit/TextPaint measurement + ~0.0002ms JS layout. FlashList, streaming AI chat, typewriter, pinch-to-zoom, obstacle reflow, Dynamic Type, Expo Web. 386 tests. MIT.
@@ -25451,27 +25427,43 @@
 
 ## agi
 
-* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
+* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 
 ## audio-recording
 
-* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
+* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 
 ## multimodal
 
-* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
+* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 
 * [TanStack/ai](https://github.com/TanStack/ai) - 🤖 Type-safe, provider-agnostic TypeScript AI SDK for streaming chat, tool calling, agents, and multimodal apps across OpenAI, Anthropic, Gemini, React, Vue, Svelte, and Solid.
 
 * [genkit-ai/genkit](https://github.com/genkit-ai/genkit) - Open-source framework for building agentic apps in JavaScript, Go, Dart, and Python, built and used in production by Google
 
+## process-automation
+
+* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
+
+## process-mining
+
+* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
+
 ## rewind
 
-* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
+* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 
 ## screen-recording
 
-* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
+* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
+
+## task-mining
+
+* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
+
+## workflow-discovery
+
+* [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 
 ## expect
 
@@ -26615,7 +26607,7 @@
 
 * [ncdai/chanhdai.com](https://github.com/ncdai/chanhdai.com) - A pixel-perfect dev portfolio and shadcn registry.
 
-* [seraui/seraui](https://github.com/seraui/seraui) - UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
+* [seraui/seraui](https://github.com/seraui/seraui) - Shadcn UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
 
 * [SameerJS6/lina](https://github.com/SameerJS6/lina) - Drop-in shadcn/ui ScrollArea replacement (Radix/Base UI) with native touch, adaptive masks, and polished interactions.
 
@@ -28987,7 +28979,7 @@
 
 ## next
 
-* [seraui/seraui](https://github.com/seraui/seraui) - UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
+* [seraui/seraui](https://github.com/seraui/seraui) - Shadcn UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
 
 * [fuma-nama/next-validate-link](https://github.com/fuma-nama/next-validate-link) - A tool that ensures all Markdown links in your Next.js, Astro, Nuxt app are valid and up-to-date. 🔗
 
@@ -29003,11 +28995,11 @@
 
 ## seraui
 
-* [seraui/seraui](https://github.com/seraui/seraui) - UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
+* [seraui/seraui](https://github.com/seraui/seraui) - Shadcn UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
 
 ## tailwind
 
-* [seraui/seraui](https://github.com/seraui/seraui) - UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
+* [seraui/seraui](https://github.com/seraui/seraui) - Shadcn UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful, interactive and responsive interfaces fast and easy.
 
 * [flornkm/dither-plugin](https://github.com/flornkm/dither-plugin) - A Tailwind plugin to dither things.
 
@@ -31128,6 +31120,12 @@
 ## fine-tuning
 
 * [unslothai/unsloth](https://github.com/unslothai/unsloth) - Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
+
+## gemma
+
+* [unslothai/unsloth](https://github.com/unslothai/unsloth) - Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
+
+* [ollama/ollama](https://github.com/ollama/ollama) - Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
 
 ## reinforcement-learning
 
